@@ -3,5 +3,6 @@
 
 * [[소개|introduction]]
 * [[프로그램 순서도|Program Flowchart]]
-* [[암호화 되는 파일 리스트|Decryption key]]
+* [[암호화 되는 파일 리스트|File List]]
+* [[복호화 키|Decryption key]]
 * [[개발자|developer]]
