@@ -1,1 +1,1 @@
-Welcome to the Ransomware wiki!
+# Ransomware
