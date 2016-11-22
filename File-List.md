@@ -3,17 +3,17 @@
 - http://fileinfo.com/filetypes/common 참고
 
 ###Text Files
-.DOC	Microsoft Word Document
-.DOCX	Microsoft Word Open XML Document
-.LOG	Log File
-.MSG	Outlook Mail Message
-.ODT	OpenDocument Text Document
-.PAGES	Pages Document
-.RTF	Rich Text Format File
-.TEX	LaTeX Source Document
-.TXT	Plain Text File
-.WPD	WordPerfect Document
-.WPS	Microsoft Works Word Processor Document
+- .DOC	Microsoft Word Document
+- .DOCX	Microsoft Word Open XML Document
+- .LOG	Log File
+- .MSG	Outlook Mail Message
+- .ODT	OpenDocument Text Document
+- .PAGES	Pages Document
+- .RTF	Rich Text Format File
+- .TEX	LaTeX Source Document
+- .TXT	Plain Text File
+- .WPD	WordPerfect Document
+- .WPS	Microsoft Works Word Processor Document
 
 ###Data Files
 .CSV	Comma Separated Values File
