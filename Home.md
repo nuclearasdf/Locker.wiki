@@ -26,8 +26,8 @@
 5. [[팀원 역할 분담|역할 분담]]
 
 ## 팀 구성원
-- 122316 조동빈
-- 122289 박종찬
-- 122298 김동호
-- 122302 하원철
-- 122317 한종수
+- 122316 조동빈 / [JoDongBin](https://github.com/JoDongBin)
+- 122289 박종찬 / [jjongchan](https://github.com/jjongchan)
+- 122298 김동호 / [v1vi1i](https://github.com/v1vi1i)
+- 122302 하원철 / [StarC27](https://github.com/StarC27)
+- 122317 한종수 / [HanJongSu](https://github.com/HanJongSu)
